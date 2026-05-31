@@ -1,12 +1,5 @@
 ## Plotting graphs and functions
 
- 
-- [Examples](#examples) 
-- [Used JavaScript libraries](#used-javascript-libraries) 
-- [Generating JavaScript output](#generating-javascript-output) 
-
-## Examples
-
 These are some functions integrated in Symja, which allow the output of a graphical "JavaScript control".  
 
 * [BarChart](functions/BarChart.md)			
